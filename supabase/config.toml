@@ -1,0 +1,20 @@
+# Supabase CLI config for HAWP.
+# Link to your hosted project with:  supabase link --project-ref <ref>
+# Apply migrations with:            supabase db push
+# (Local stack `supabase start` needs Docker; hosted push does not.)
+
+project_id = "hawp"
+
+[db]
+major_version = 15
+
+[auth]
+# Update site_url / additional_redirect_urls for your deployment.
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://whatsapp.hiy.agency"]
+jwt_expiry = 3600
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false

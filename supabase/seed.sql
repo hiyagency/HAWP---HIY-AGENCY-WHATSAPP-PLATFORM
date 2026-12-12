@@ -1,0 +1,11 @@
+-- ─────────────────────────────────────────────────────────────────────────────
+-- HAWP seed
+-- A workspace needs an owner (an auth.users row), so the HIY workspace is NOT
+-- seeded here. Instead the first sign-up bootstraps it in the app:
+--   • the first user is marked super_admin,
+--   • the "HIY Agency" workspace is created via public.create_workspace(),
+--   • that user becomes its owner.
+-- See src/app/(auth) bootstrap logic (M0, task #5).
+--
+-- Add demonstration data below only when clearly labelled as demo.
+-- ─────────────────────────────────────────────────────────────────────────────
